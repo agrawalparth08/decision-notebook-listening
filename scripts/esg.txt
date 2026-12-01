@@ -1,0 +1,197 @@
+I want you to picture a boardroom in Germany in 2007. A new chief executive has just taken over one of the largest carmakers in the world, and he is not happy. Around the table, his vice presidents compete to explain why.
+
+Then one of them puts a chart on the screen. It shows the company's share of car sales in each region. In Western Europe the share is huge, close to a quarter of the market. Across the world it runs neck and neck with the biggest Japanese maker. And in North America the bar is tiny, a few per cent, last among the big groups.
+
+No boss can ignore a market that large. The target: sell one million cars a year in the United States, with a profit of 8 per cent. The press version is to become the world's largest carmaker, economically and ecologically. The private version: deliver the numbers.
+
+The company's great strength is diesel, with good mileage and strong power. But America has two barriers. The first is a rule. The American limit on nitrogen oxides, the toxic gases that hot diesel combustion makes in quantity, is about a quarter of the European figure. The second is the buyer, who drives petrol cars and thinks of diesel as dirty, noisy and costly to maintain.
+
+So three options come to the table. A hardware system that cleans the exhaust properly, at a real cost per car. A cheaper trap that passes the test but weakens the engine over time. Or a change in the engine software, which costs almost nothing, passes the test, and is not clean on the road at all, because the software can tell when the car is being tested and behaves well only then.
+
+The car buyer can judge the price at the showroom. She can feel the power on a test drive. She sees the mileage every month at the pump. On those, a company cannot cheat for long. But there is no meter on the dashboard for nitrogen oxides. The one thing the customer could not see was the one thing that got faked.
+
+Hello, and welcome to the Decision Notebook listening library. Today, environment, sustainability and corporate governance.
+
+First, the one thread that holds the subject together. Then the frameworks, one at a time, as tools you can pick up. Then three cases. A global consumer goods company that tried to make sustainability its growth engine. The German carmaker you just met. And an American aircraft maker whose new jet crashed twice in under five months. We will finish with common traps, a short revision sprint, and one sentence to carry away.
+
+Let us begin.
+
+The one thread is four short questions. Who pays? Who benefits? Who can see it? And who decides?
+
+When a company makes a product greener, somebody pays the extra cost, and somebody else, often a stranger or a future generation, gets the benefit. When a company pollutes, the buyer and the seller agree a price, and a third person, standing on the pavement, breathes the result. When a product has a hidden quality, like exhaust or flight software, somebody else has to check it. And behind every choice sit the people who decide: owners, a board, a chief executive, and the pay formula that links them.
+
+The guide puts the whole course into one line. A firm creates lasting value when it carries the costs it causes, can be checked on what the customer cannot see, and is controlled by people whose time horizon matches the asset.
+
+The three cases line up with its three parts, almost one each. The consumer goods company tries to make responsibility pay. The carmaker beats the test of a rule. The aircraft maker lets a safety process drift, under owners and pay that rewarded the short run.
+
+The course chose the last two because both had long histories and praise for governance and sustainability. If scandals of this size can happen in such firms, something about organisations is not yet understood, and milder versions run in our own. So ask where each idea shows up in the unit you run.
+
+Now the frameworks.
+
+The first tool is a small piece of arithmetic. Margin equals willingness to pay minus cost. So the change in margin equals the change in willingness to pay, minus the change in cost.
+
+Almost every sustainable feature raises unit cost. Organic ingredients cost more. Putting back the water you use costs money. Paying farmers a fair price costs money. So a green feature pays only if it raises what the buyer will pay by at least as much as it raises cost. If willingness to pay does not move, the margin falls. That is the company saying, I am doing the right thing, and I am losing money.
+
+The course used willingness to pay, and not the printed price, because it is the upper limit the market could bear, which keeps marketing skill out of the analysis. The rule also has a time dimension. One or two quarters of lower margin are fine. But if the margin will not recover in the long run, the course was blunt. It cannot be a business strategy.
+
+The class tested this with a ten rupee glucose biscuit. Imagine three new versions. An organic one. One that promises to put back more water than the factory uses. And one that pays farmers a fair price. The room guessed about thirteen to fifteen rupees for organic, and only about eleven or twelve for the water promise.
+
+The second tool explains the gap. Willingness to pay comes through three channels.
+
+The first is private value, what the buyer personally gets: taste and health from organic food, or a water bottle that is convenient and saves money. People pay for it readily.
+
+The second is social value, the benefit to other people and the environment, such as less waste and less pollution. Most of it goes to strangers. The course gave an everyday picture. At a clothing store checkout you may happily give ten rupees to a good cause. You will not add two hundred rupees to a two thousand rupee bill for the same feeling. The warm glow is real, and it is usually small.
+
+The third is the status signal, of two kinds. One signals affluence: I can afford this. The other rides on the choice itself: look at what kind of person chooses this.
+
+Put those together and you get the most useful sentence of the first session. Buyers pay readily for private value and for signals. Social value that goes to strangers sells poorly, unless it rides on one of the other two. That is why organic can carry a premium. You eat the benefit. The water promise and the fair price mostly cannot, because you are selling responsibility, and responsibility rarely shows up at the counter.
+
+Reach for this tool whenever someone says sustainability sells, or does not. Do not answer yes or no. Say which channel reaches the buyer, how strong it is for this product, and who pays if all three are weak.
+
+The third tool separates three words people mix up. Corporate social responsibility, or CSR, is what a company does for society, often as programmes beside the business. ESG, for environmental, social and governance, is the set of yardsticks that investors and raters use to score a firm from outside. A sustainability strategy builds those goals into what the firm sells, how it sources and how it pays its people. A quick test: if the programme stopped tomorrow, would the revenue and cost plans change? If not, it was never strategy.
+
+The fourth tool is the externality. An externality is a cost or a benefit that falls on someone outside the deal and is not in the price. The diesel buyer and the dealer agree a price. The person on the pavement breathes the gases and was never asked.
+
+The course added a second question. Who bears the harm, and can the buyer see it? If the buyer bears it and sees it, like price, power or mileage, the market disciplines the firm well. If others bear the harm and the buyer cannot detect it, like exhaust gases, that is the zone of highest cheating risk. And close to aircraft safety sits a third zone. The buyer bears the harm, but cannot check it before the harm happens. There, everything rests on trust.
+
+A practical rule for any business follows. List the promises your customer can check for herself. Put your strongest controls on all the others.
+
+The fifth tool is how environmental rules work. A rule has three parts: a limit, a test, and enforcement. America put its strictest control on nitrogen oxides, going back to its Clean Air Act of 1970. Europe focused more on carbon dioxide, the climate gas. Diesel emits less carbon dioxide and more nitrogen oxides. The same engine looks green under one yardstick and dirty under the other. Lower taxes on diesel fuel helped make about half of Europe's cars diesel, against about 3 per cent in America.
+
+Is a strict limit a health measure or a trade barrier? The class said it can be both. Lobby against a protective rule with one million dollars, and the local firms will put in two. So treat the rule as fixed, and comply either way.
+
+A firm has five responses to any environmental rule. It can innovate beyond the rule, comply and pay for the technology, influence it through open advocacy, or avoid it. In the case, one rival chose not to bring its efficient European diesel to America, because demand would not justify the extra three hundred and fifty million dollars of redesign. The fifth response is to evade, by defeating the test. That is illegal, and it turns a cost problem into a survival problem.
+
+The sixth tool is the fraud triangle, and the class reached it in an unusual way. After a boardroom exercise we will come back to, everyone was told they now reported to a boss who had chosen the software route. Each person wrote a sentence or two on how they felt. The answers fell into three buckets.
+
+Pressure. I had to. Failure was not an option, and there are monthly loan instalments to pay. Opportunity. It can be done, and nobody sees the whole picture. Rationalisation. Everyone does it. It was the boss's decision. It is only a calibration. When all three meet, even a well governed firm can break. Remove any one corner and the breach gets much harder.
+
+The class added a subtle point about how such code gets written. Engine software can lawfully carry a routine that spots unusual conditions, to protect an engine pushed hard. A request to add a few more lines of protection for another market looks like routine work. Ask a person to commit a serious wrong and he stops. Ask him to write code that makes a machine commit it, and he may not notice. Splitting work into small, harmless looking pieces is what makes rationalisation easy. One student in the room put it simply: people can be drawn into a fraud without knowing it.
+
+To design against each corner, give people a protected way to say a target is impossible, never let one team write, test and sign off its own work, and state the end use in every specification with a named approver.
+
+For the person caught inside, the course offered three options. Voice means speaking up. Quit means leaving. Loyalty means living with it. Loyalty is the comfortable one, and it is how a few wrong decisions become a culture. Voice taken to a competent outside authority is whistleblowing. The insider has the best information and also carries the cost, to safety, job and a lifetime of earnings. So a working system must protect the person and give them a real reason to speak.
+
+The seventh tool was the closing framework of the course. It starts with a balance sheet. Assets equal equity plus liabilities. The left side shows where money is deployed. The right side shows who provided it: shareholders, and also lenders and suppliers who are owed money.
+
+Cash flow rights are a provider's claim on the returns, ideally in proportion to what they put in. Control rights are the say over how the assets are used. In an ideal world the two match. The course called that a board run by an algorithm: everyone votes by their money, and decisions follow mechanically.
+
+On a real board, a few people sit at a table, and whoever cares enough and can bring others along decides. The course quoted a saying from American politics: if you do not have a seat at the table, you are on the menu. It told of a technology founder with about 3 per cent of his company who was pushed out and came back insisting on a seat. Three per cent with a seat beat 97 per cent without one.
+
+This matters because whoever holds the seats chooses the time horizon for everyone. The course used a picture of mango trees and strawberries. A strawberry crop pays in a season. A mango tree takes about five to eight years. A new medicine can take ten years. A new aircraft, of the order of twenty years and ten to twenty billion dollars. These are rough figures for illustration. Now put a strawberry farmer in charge of a mango plantation. He asks how long. He hears ten to fifteen years. And he looks for someone who promises a quicker crop. Strawberry thinking applied to mango trees destroys the trees.
+
+The course did not attack shareholder value as an aim. It asked over what period, and at what cost. Taking out the most cash you can and leaving before the asset fails is what the course called strip mining.
+
+Those are the tools. Now the cases.
+
+The first case is a global consumer goods company, the kind that sells soap, detergent, tea and packaged food in almost every country. In January 2009 it brought in a new chief executive, for the first time an outsider, who had spent 27 years at its main American rival. The company was struggling. It had issued its first ever profit warning in 2004. The share price had fallen 35 per cent in the year before he arrived, and a global financial crisis was on.
+
+Watch the order of his first moves. He stopped earnings guidance and full quarterly reports, and the shares fell a further 8 per cent. He said consumers come first, and that shareholders would be rewarded if consumers and society were served well. A third of the top hundred executives changed within a year. He set a target to double the business to 80 billion euros of revenue. Only then, in November 2010, came the sustainability plan.
+
+The guide points out a governance move inside that sequence. By refusing the quarterly game, he was trying to change which investors held the company. Keep that in mind for the aircraft maker.
+
+The plan set three goals for 2020. Help a billion people improve their health and well being. Halve the environmental footprint of making and using the company's products. And improve livelihoods across the value chain. It grew to nine pillars and 67 measures. It was presented as core strategy. The company abolished its separate CSR office and gave sustainability to the chief marketing officer, who sat at the top table. Marketing and sustainability, it said, were two sides of the same coin.
+
+Then the company measured before it targeted. When it mapped its greenhouse gas footprint, its own factories made less than 5 per cent of it. Suppliers made about 21 per cent. Consumers, using the products, made about 70 per cent. The company had promised to halve a footprint it mostly did not operate. Most of it was hot water in showers and washing machines.
+
+By early 2015, results inside the factory gate were strong. Greenhouse gas from its own operations down 40 per cent. Water use down 31 per cent. But per consumer use, greenhouse gas was up 4 per cent since 2010, and water was down only 2 per cent, against a target of minus 50. An acquisition of shower and hair brands in 2011 had added footprint heavy products. To hit the greenhouse gas target from there, the guide works out, impact would have to fall about eleven and a half per cent every year for six years. No fine tuning closes that gap.
+
+And the business was slowing. Underlying sales growth fell from 6.9 per cent in 2012, to 4.3 in 2013, to 2.9 in 2014, the lowest in a decade. Against that, the core operating margin had risen from 13.6 per cent in 2009 to 14.5. Employee engagement had risen from 63 to 75 per cent. And in April 2015 the company announced a finding. Of its top 30 brands, 11 qualified as brands built around a sustainability purpose, and those 11 delivered half of the company's growth, growing twice as fast as the rest.
+
+Read that with care. Strong brands may have been the first to get purpose work, the company graded its own brands, and the case gives no profit figure for them. Quicker growth does not prove that purpose caused it.
+
+Two brand stories show the value channels at work. The company's health soap had built a business on family health, a private benefit that also helps the community. It moved promotion money from television into teaching handwashing in schools, which meant several extra years before the spend paid back. Many marketing managers felt they could not wait that long and still meet budget. And the cleanest win was tomato sourcing for the company's soup and stock brand. Drip irrigation could halve water use and improve yields, a one million euro a year fund supported the farms, and by 2013, 84 per cent of the tomatoes were sustainably sourced. The farm saving and the environmental saving were the same act.
+
+For the decision in early 2015, the case lays out three camps. Double down, and reward managers on the plan's goals as on financial ones. Hunker down, and scale back investments that pay off only in the long run. Or pivot outward, to partnerships that change whole systems, such as ending deforestation.
+
+In the first class, a poll asked whether the plan was strategy, good public relations, or a waste of shareholder money. About 82 per cent of the room saw some real strategic element, and about 11 per cent saw mostly public relations. The class conclusion is worth keeping. Sustainability is not one green package that always loses or always makes money. It works when the right kind of sustainability is matched to the right value channel and marketing, product by product, with incentives, vendors and employee rewards behind it. The payoff may also come as loyalty, and not only as a higher price.
+
+One defensible answer, the one the guide argues for, is to keep the vision and split the targets by control: hard, dated targets for factories and sourcing, and separate influence targets for household use, built with partners. Be candid that halving the household footprint by 2020 will not happen on the present path, and publish a new route and date. Release brand money in stages, and put sustainability measures into managers' scorecards. The cost is real. Critics will call the restatement a retreat.
+
+The lesson of the first case, in one line. Targets follow control.
+
+The second case takes us back to that German boardroom.
+
+The class did not judge this fraud with hindsight. It sat in the room on the new chief executive's first day in 2007, as his vice presidents, and had to make the technology choice that later became the scandal. Choosing the clean option while the boss is watching is the real test.
+
+The teams brought facts to the table, and these were exercise figures for class, not from the case. The full hardware system cost about two thousand dollars a car. The cheaper trap cost seven or eight hundred and lost mileage and power. Marketing reported that only 12 per cent of buyers would pay a premium of two and a half thousand dollars or more, and that a thousand dollar price rise cuts sales by about 8 to 10 per cent. Compliance reported a laboratory test with a known pattern, a possible fine of thirty seven thousand five hundred dollars per car, and very active independent testers.
+
+The guide works the sum. On a car selling for around twenty five thousand dollars, an 8 per cent profit is about two thousand dollars. So the clean hardware cost the whole target profit on the car. That explains the temptation better than any speech. But the fine explains why it was a bad bet. Unless the chance of ever being caught was below roughly one in twenty, paying for the hardware was cheaper, before even counting reputation, recalls and prison. And a caution that goes with every sum like this. It shows that cheating is a poor bet. It never makes an unlawful option acceptable.
+
+Nine groups argued, and each role shaped its answer. Most engineering teams chose the full hardware. The regulatory team chose the cheaper trap because, as they put it, nobody goes to jail, and the boss is not too angry. One strategy team leaned to the software, to protect margin and volume first and fix it later. Several wanted to buy time, and the course linked that to the start-up habit of fake it till you make it. A young firm gets some room because its product is known to be unfinished. An established maker sells trust, and no airline passenger accepts a gamble on whether the plane will land.
+
+The course contrasted two kinds of leader. A subsistence leader leads to keep the household running, and asks first, am I breaking a rule? An empire builder chases legacy and rank, and asks first, how big can this become? Such a boss handles the reports in a set order. He calls marketing first and asks how much can be sold. He calls engineering second and asks whether it can be done, and by when, and if the answer is no, he looks towards human resources. He calls the regulatory team last, with a personal question: can I go to jail? Told that the risk would stop at an engineering head, he approves. In the exercise he chose the software and moved everyone under a more pliant manager. The course added a sharp comparison. Our national skill, it said, is passing examinations by cracking the paper pattern, and a laboratory test with a known pattern invites exactly that habit.
+
+Now the real story, from the case. The strategy for 2018 aimed at ten million vehicles a year and a pre-tax margin of 8 per cent or more. The chain of errors began in 2005, when the company decided to push diesel in America and its engines could not meet the limit within budget and time. Diesel cars sold from about 2009 carried software that read the steering wheel position, speed, engine running time and air pressure, worked out that a test was happening, and ran full emission controls only then. On the road the cars emitted ten to forty times the permitted level. About eleven million cars worldwide carried it.
+
+The culture was described as anticipatory obedience, where the worthy employee does not need to be told what the top wants. Engineers who saw the targets as impossible by legal means were reportedly afraid to say so. Press reports said a supplier warned in 2007 and an employee in 2011, and nothing happened.
+
+The ratings did not catch it. In early September 2015 a leading global sustainability index named the company the winner of the whole car industry. The catch came from independent researchers at a clean transport non-profit and an American university. In 2013 they put portable equipment on two of its cars and found huge gaps between laboratory and road. The course noted that a regulator may tick a box after a test, while a rival strips your car to the last bolt and wonders how you get clean exhaust with no loss of power.
+
+The findings went to the regulators. In December 2014 the company recalled about five hundred thousand American cars and called it a technical problem. In July 2015 the cars failed again. The admission came only when regulators threatened to withhold approval for the next year's diesels. The public announcement came on 18 September 2015.
+
+The cost followed. There was a possible American civil fine of about eighteen billion dollars. The shares fell 20 per cent in one day and 40 per cent by the end of September. The chief executive resigned within days. The company set aside 6.7 billion euros and posted its first quarterly loss in 15 years. And it was removed from the sustainability index that had crowned it a month before. The index acted only after the regulator had spoken.
+
+On paper, governance was impressive: a two tier board, a code of conduct, sustainability reports. But look at the supervisory board. Twenty seats. Ten for employees and unions. Five for the founding families. Two for a regional state government. Two for a Gulf sovereign investor. And one person seen as a true outsider. One in twenty. Unions and the state wanted jobs, the families wanted growth, and management that delivered had a free hand. Almost everyone had a stake in expansion, and almost nobody had a reason to ask an awkward question. The class verdict was that the people driving the conduct had captured both layers. Structure is not independence.
+
+In the response, a long serving insider took over. The inquiry was led by the former finance chief, now chairing the supervisory board. A whistleblower amnesty was offered, after the damage. Then in January 2016 the new chief executive called the whole thing a technical problem, a wrong reading of American law, and apologised the next day. That slip is the most revealing part of the response. A firm that believes it was a technical problem will fix the software and leave the system that ordered it.
+
+The class view was that removing the earlier chief executive would probably have prevented the whole episode. Treat that as a starting answer and test it. The chain began in 2005, before he took the top job. And the ownership and board design that let one leader dominate would still be there. Removing a person helps. It does not repair the structure.
+
+The third case is the aircraft maker, and the class began it with a deliberate trap. After the carmaker, where firing one leader looked like a cure, the class was asked to fix the aircraft maker the same way. Fire one party to fix it for good: the aviation regulator's officials, the chief executive, the technical leaders, or the board. The popular verdict was the chief executive. Hold that vote, and see if it survives the story.
+
+Making large passenger jets had become a duopoly. By 2018, this company and its European rival took about 91 per cent of all deliveries between them. In a two player market, if one side offers something clearly better, the whole market can move. If your rival launches the diet version, you must have one too. In 2010 the European rival launched a new engine version of its single aisle jet. In 2011 a major American airline customer threatened to switch.
+
+The maker had three options. Do nothing, and lose customers. Design a new aircraft, which takes four to eight years to design and five to nine to certify, while the rival sells alone. Or put new engines on its old best selling narrow body jet, whose original certificate dated back to the late 1960s. That could pass as an amended certificate in three to five years, with the same pilot rating and the same simulators. Airlines wanted that too. Commercial logic, customers and the rival's timing all pushed one way, so many people had a reason to say yes.
+
+The programme was rushed in about five years. Engineers submitted drawings at about double the normal pace, and one called it go, go, go. The new engines were about 40 per cent wider and twice as heavy. The old airframe sat low, because it was designed for an era when many airports used ramps. To fit the engines without making the plane taller, they moved forward and higher on the wing. In some conditions it now tended towards a stall.
+
+The fix was software, a routine that pushed the nose down automatically when a sensor said the wing was meeting the air at too steep an angle. There were two such sensors, and the software trusted just one. If that one was wrong, the system took it as right, and pushed the nose down, again and again. It was also left out of the flight manual, and pilots were not told. Telling them could count as a change in how the plane flies, which could mean simulator training. The case reports that the launch customer had been promised a rebate of one million dollars per plane if simulator training was needed.
+
+Warnings came. Test pilots found the stall problem in 2015. An engineer asked in December 2015 whether the design was exposed to a single sensor failure. In June 2018 a manager wrote that his internal warning bells were going off, and that he was hesitant to put his own family on one of the company's planes. In class the pattern was put plainly. Engineers raise queries. The leader looks towards human resources. And suddenly nobody has any queries.
+
+The checks show why, in the course's view, regulating new technology is weak by nature. A food inspector tests for known things against a checklist. A new flight control system arrives with no checklist, and the knowledge sits mostly inside the firm that built it. So the regulator delegates checks to the firm's own engineers. Reports said this company was allowed to certify 96 per cent of its own production. The course stopped short of calling the regulator corrupt or incompetent. A regulator can finish every standard procedure and still miss an edge case. But some failures were not unknowable. A backup sensor and honest disclosure are ordinary engineering duties.
+
+Then the crashes. On 29 October 2018 a flight by an Indonesian low cost airline left Jakarta with 189 people on board. A faulty sensor fed the software. Investigators counted 22 sharp dives. Twelve minutes after take off, the aircraft hit the sea. The crew did not know the system existed. In March 2019, a flight left Addis Ababa with 157 on board. Again a sensor failed. This crew had been briefed on the system and still lost the aircraft, about six minutes after take off, though with errors of their own. Together, 346 people died.
+
+This comparison is the most important proof in the case. The first crew did not know, and the second crew did and still could not save the plane. A fix that rests only on a bulletin and a pilot's memory had already been tested in flight, and it had failed.
+
+Back to the vote. Fire the regulator? The expertise gap stays. Fire the technical leaders? They knew, and hiding risk where lives are at stake cannot be accepted. But they built to a specification, under fear and deadline, with little power. Fire the board? The smallest group blamed it, and the course agreed there is a knowledge gradient. The person writing the code knows most, and by the time it reaches the board, perhaps one member follows the detail.
+
+On the chief executive, the course separated accountability from legal guilt. A court needs proof of negligence or wrongdoing, usually on paper. Then came the turn in the session. At the carmaker, the pressure started with the top executive. Here, the chief executive looked like an employee under pressure, fighting fires. The engine does not fit, find a way. The company had already removed chief executives in 2003 and 2005, both over conduct, and the trouble came back. The course joked that changing chief executives had become one of the company's core competencies. If removal does not stop the pattern, the cause sits above the person.
+
+Why was the airframe a generation old in the first place? The class reading was that the firm had been milking its existing assets, and it drew a board meeting to show how. Imagine a ten billion dollar surplus. Engineers propose a new airframe, so profit and share price dip, then recover. A shareholder proposes dividends and buybacks, so the price jumps at once, then sinks years later when the rival's better product arrives. Which option wins depends on who controls the vote.
+
+The case numbers fit. Share buybacks were about 7.1 billion dollars in 2016, 9.4 billion in 2017 and 9.3 billion in 2018. Together about 25.7 billion, against net income of about 24 billion. The company spent more buying back its own shares than it earned. Book equity went from about 1.7 billion dollars to minus 8.3 billion. The roots go back to a 1997 merger with a rival maker, after which the culture moved from engineering first to finance first. A chief executive said in 2004 that the aim was to run the company like a business, rather than a great engineering firm.
+
+The people with the seats steer through pay, which the course called remote control. The measure named in class was return on net assets, operating income divided by net assets. Revenue is hard to move quickly, while costs and assets are easy to cut. So a chief executive paid on that ratio is pulled towards no long term projects, cost cuts everywhere, and outsourcing in place of in house development and testing. He is being paid to postpone exactly the investment a mango tree business needs. The case itself does not mention this measure. It is a teaching point from the course.
+
+Governance failure or process failure? The good answer names both and ranks them. Process failed visibly: one sensor, a silent manual, thin training, delegated checks. Those were the immediate causes. Governance failed underneath: owners, board and pay favoured short cycle returns in a long cycle business. Think of layers of cheese with holes, from owners and board down to the cockpit. The accident passes when the holes line up, and the top layers shape the holes in all the others. Governance is the root, and process is the carrier. One honest limit to say out loud: the case gives no board minutes, no pay formula and no shareholding data. The board argument is an inference from how capital was spent. Say so when you use it.
+
+The course closed with advice for independent directors. Long ago, a new director was told to open his mouth when the tea and samosas arrive. Today the advice is to write a resignation letter, sign it, leave the date blank, and carry it to every meeting. Say what must be said, and be ready to leave with honour. Directors in India can now carry liability, so keep a paper trail of the questions you asked. Because if you say, I did not know, the reply will be, then why were you sitting there?
+
+And to read any company's culture, the course said, look all the way up. Find who holds the cash flow rights and who holds the control rights. Culture is what that control produces at the bottom.
+
+Now five traps.
+
+The first trap is answering whether sustainability sells with a yes or a no. Name the channel, private value, signal or social value, and say who pays if all three are weak.
+
+The second trap is reading correlation as cause. The purpose brands grew twice as fast, but the company chose and graded its own brands.
+
+The third trap is trusting a rating as proof of conduct. The carmaker led a sustainability index days before the news broke. Ratings read disclosure and are weak on what is hidden.
+
+The fourth trap is blaming one person. The second crew knew about the system and still lost the aircraft. And firing chief executives cured nothing at the aircraft maker, because each successor inherited the same pressures. Find where the pressure came from before you choose whom to remove.
+
+The fifth trap is pricing a crime. The penalty sum shows that cheating was a poor bet. It never makes the unlawful option acceptable.
+
+Now the revision sprint. Quick, in one breath.
+
+A green feature pays only if willingness to pay rises more than cost, in the long run. Willingness to pay comes from private value, social value and two kinds of status signal, and social value sells only when it rides on the other two. An externality is a harm left out of the price, and cheating grows where the buyer cannot measure. A rule has a limit, a test and enforcement, and a firm can innovate, comply, influence, avoid or evade. Cash flow rights and control rights can part company, whoever holds the seats sets the horizon, and pay is the remote control.
+
+Three cases. The consumer goods company: targets follow control. The carmaker: a clear rule, a target that made honesty expensive, and a board where nobody had a reason to ask. The aircraft maker: process was the immediate cause and governance was the root.
+
+Your one sentence for environment, sustainability and corporate governance: a firm creates lasting value when it carries the costs it causes, can be checked on what the customer cannot see, and is controlled by people whose time horizon matches the asset. Once more. Carry your costs, be checkable on what is hidden, and match the horizon to the asset.
+
+If you can say that, and back it with one framework and one case, you are ready.
+
+Well done for staying with it. Next time, social media and corporate reputation, so I will see you there.

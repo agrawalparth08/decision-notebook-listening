@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Listening Library · The Decision Notebook</title>
-<meta name="description" content="25 audio episodes on general management, one per subject. One thread per subject, frameworks as tools, case stories told properly.">
+<meta name="description" content="28 audio episodes on general management, one per subject. One thread per subject, frameworks as tools, case stories told properly.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
 :root{
@@ -143,8 +143,8 @@ footer p{margin:.3rem 0}
     <div class="hero-text">
       <div class="kicker">Audio series · The Decision Notebook</div>
       <h1>The Listening Library</h1>
-      <p>Twenty-five general management subjects, as full-length episodes for the ears. One thread per subject, the frameworks as tools, and the case stories told properly. Built for the commute, the walk, and the fifteen minutes before you sleep.</p>
-      <div class="meta"><b>25 episodes</b> · <b id="total-hours">about 15 hours</b> · Narrated in Parth's voice</div>
+      <p>Twenty-seven general management subjects, as full-length episodes for the ears. One thread per subject, the frameworks as tools, and the case stories told properly. Built for the commute, the walk, and the fifteen minutes before you sleep.</p>
+      <div class="meta"><b>28 episodes</b> · <b id="total-hours">about 17 hours</b> · Narrated in Parth's voice</div>
       <div class="actions">
         <button class="btn primary" id="play-all"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Play from the start</button>
         <button class="btn ghost" id="resume" hidden>Resume where I left off</button>
@@ -244,6 +244,10 @@ const SECTIONS = [
   {name:"Strategy", eps:[
     {id:"csg", title:"Competitive Strategy", sub:"Saying no, on purpose", min:42},
     {id:"corpstrat", title:"Corporate Strategy", sub:"Where to compete, and what the centre adds", min:42}]},
+  {name:"Technology, governance and reputation", eps:[
+    {id:"ai", title:"Artificial Intelligence", sub:"Which model, where, under whose control, at what cost", min:39},
+    {id:"esg", title:"Sustainability and Corporate Governance", sub:"Who pays, who benefits, who can see it, who decides", min:39},
+    {id:"smcr", title:"Social Media and Corporate Reputation", sub:"You control your signals, not what people believe", min:39}]},
 ];
 const EPS = SECTIONS.flatMap(s => { s.eps.forEach(e => e.section = s.name); return s.eps; });
 EPS.forEach((e,i)=>e.idx=i);
